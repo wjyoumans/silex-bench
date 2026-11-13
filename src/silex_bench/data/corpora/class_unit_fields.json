@@ -1855,7 +1855,7 @@
       "benchmark_role": "family",
       "family": "cyclotomic_reduced",
       "source": "Family spot-test (Q(zeta_21) given by a reduced non-cyclotomic defining polynomial); polredabs(polcyclo(21)) returns polcyclo(21) itself, so the polynomial is the generator of Q(zeta_21) with least T2 norm among those whose minimal polynomial is not a cyclotomic polynomial (qfminim over the nfinit(polcyclo(21)) T2 form, ties broken by lexicographically least coefficient vector); PARI/GP 2.17.4 (/usr/bin/gp, 1 thread) bnfinit(pol,1) then bnfcertify(bnf)=1 on 2026-11-13 (certified), bnfcertify 45 ms; h=1, cyc=[], regulator=70.399398002735353550913; Silex proven mode (silex main 15e41d4e, bench check on 2026-11-13) succeeds with certification_status proven and agrees with PARI 2.17.4 bnfinit+bnfcertify (56 ms) on class order, invariants and unit rank, transaction 38.8 ms (single run, unpinned, not a gated measurement)",
-      "grh": {"expected_success": true, "source": "Family spot-test row in the conditional population; same field as the proven row; Silex grh mode (silex main 15e41d4e, bench check on 2026-11-13) succeeds in 11.2 ms and agrees with PARI 2.17.4 bnfinit (5 ms) on class order, invariants and unit rank (single run, unpinned, not a gated measurement); a conditional-route observation, not a proof"}
+      "grh": {"expected_success": true, "source": "Family spot-test row in the conditional population; same field as the proven row; Silex grh mode (silex main 15e41d4e, bench check on 2026-11-13) succeeds in 27.0 ms and agrees with PARI 2.17.4 bnfinit (14 ms) on class order, invariants and unit rank (single run, unpinned, not a gated measurement); a conditional-route observation, not a proof"}
     },
     {
       "id": "cyclotomic_24_phi8_reduced",
@@ -1875,7 +1875,7 @@
       "benchmark_role": "family",
       "family": "cyclotomic_reduced",
       "source": "Family spot-test (Q(zeta_24) given by a reduced non-cyclotomic defining polynomial); polredabs(polcyclo(24)) returns polcyclo(24) itself, so the polynomial is the generator of Q(zeta_24) with least T2 norm among those whose minimal polynomial is not a cyclotomic polynomial (qfminim over the nfinit(polcyclo(24)) T2 form, ties broken by lexicographically least coefficient vector); PARI/GP 2.17.4 (/usr/bin/gp, 1 thread) bnfinit(pol,1) then bnfcertify(bnf)=1 on 2026-11-13 (certified), bnfcertify 10 ms; h=1, cyc=[], regulator=10.643594320761481875682; Silex proven mode (silex main 15e41d4e, bench check on 2026-11-13) succeeds with certification_status proven and agrees with PARI 2.17.4 bnfinit+bnfcertify (15 ms) on class order, invariants and unit rank, transaction 5.90 ms (single run, unpinned, not a gated measurement)",
-      "grh": {"expected_success": true, "source": "Family spot-test row in the conditional population; same field as the proven row; Silex grh mode (silex main 15e41d4e, bench check on 2026-11-13) succeeds in 11.2 ms and agrees with PARI 2.17.4 bnfinit (5 ms) on class order, invariants and unit rank (single run, unpinned, not a gated measurement); a conditional-route observation, not a proof"}
+      "grh": {"expected_success": true, "source": "Family spot-test row in the conditional population; same field as the proven row; Silex grh mode (silex main 15e41d4e, bench check on 2026-11-13) succeeds in 7.78 ms and agrees with PARI 2.17.4 bnfinit (9 ms) on class order, invariants and unit rank (single run, unpinned, not a gated measurement); a conditional-route observation, not a proof"}
     },
     {
       "id": "cyclotomic_33_phi20_reduced",
@@ -1895,7 +1895,7 @@
       "benchmark_role": "family",
       "family": "cyclotomic_reduced",
       "source": "Family spot-test (Q(zeta_33) given by a reduced non-cyclotomic defining polynomial); polredabs(polcyclo(33)) returns polcyclo(33) itself, so the polynomial is the generator of Q(zeta_33) with least T2 norm among those whose minimal polynomial is not a cyclotomic polynomial (qfminim over the nfinit(polcyclo(33)) T2 form, ties broken by lexicographically least coefficient vector); PARI/GP 2.17.4 (/usr/bin/gp, 1 thread) bnfinit(pol,1) then bnfcertify(bnf)=1 on 2026-11-13 (certified), bnfcertify 619 ms; h=1, cyc=[], regulator=62791.389758355106548875; Silex proven mode (silex main 15e41d4e, bench check on 2026-11-13) succeeds with certification_status proven and agrees with PARI 2.17.4 bnfinit+bnfcertify (678 ms) on class order, invariants and unit rank, transaction 10.7 s (single run, unpinned, not a gated measurement)",
-      "grh": {"expected_success": true, "source": "Family spot-test row in the conditional population; same field as the proven row; Silex grh mode (silex main 15e41d4e, bench check on 2026-11-13) succeeds in 11.2 ms and agrees with PARI 2.17.4 bnfinit (5 ms) on class order, invariants and unit rank (single run, unpinned, not a gated measurement); a conditional-route observation, not a proof"}
+      "grh": {"expected_success": true, "source": "Family spot-test row in the conditional population; same field as the proven row; Silex grh mode (silex main 15e41d4e, bench check on 2026-11-13) succeeds in 256 ms and agrees with PARI 2.17.4 bnfinit (42 ms) on class order, invariants and unit rank (single run, unpinned, not a gated measurement); a conditional-route observation, not a proof"}
     },
     {
       "id": "cyclotomic_36_phi12_reduced",
@@ -1915,7 +1915,7 @@
       "benchmark_role": "family",
       "family": "cyclotomic_reduced",
       "source": "Family spot-test (Q(zeta_36) given by a reduced non-cyclotomic defining polynomial); polredabs(polcyclo(36)) returns polcyclo(36) itself, so the polynomial is the generator of Q(zeta_36) with least T2 norm among those whose minimal polynomial is not a cyclotomic polynomial (qfminim over the nfinit(polcyclo(36)) T2 form, ties broken by lexicographically least coefficient vector); PARI/GP 2.17.4 (/usr/bin/gp, 1 thread) bnfinit(pol,1) then bnfcertify(bnf)=1 on 2026-11-13 (certified), bnfcertify 45 ms; h=1, cyc=[], regulator=162.83770139745830640609; Silex proven mode (silex main 15e41d4e, bench check on 2026-11-13) succeeds with certification_status proven and agrees with PARI 2.17.4 bnfinit+bnfcertify (52 ms) on class order, invariants and unit rank, transaction 25.1 ms (single run, unpinned, not a gated measurement)",
-      "grh": {"expected_success": true, "source": "Family spot-test row in the conditional population; same field as the proven row; Silex grh mode (silex main 15e41d4e, bench check on 2026-11-13) succeeds in 11.2 ms and agrees with PARI 2.17.4 bnfinit (5 ms) on class order, invariants and unit rank (single run, unpinned, not a gated measurement); a conditional-route observation, not a proof"}
+      "grh": {"expected_success": true, "source": "Family spot-test row in the conditional population; same field as the proven row; Silex grh mode (silex main 15e41d4e, bench check on 2026-11-13) succeeds in 17.9 ms and agrees with PARI 2.17.4 bnfinit (8 ms) on class order, invariants and unit rank (single run, unpinned, not a gated measurement); a conditional-route observation, not a proof"}
     },
     {
       "id": "cyclotomic_real_23_deg11",
