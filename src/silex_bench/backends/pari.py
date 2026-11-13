@@ -299,7 +299,7 @@ _CLASS_UNIT_OPERATIONS = ("class_unit_proven", "class_unit_grh")
 # below this threshold is re-measured by repeating the call until the total
 # wall time reaches _REPEAT_MIN_TOTAL_MS.  The headline target_internal_*
 # values stay the single-call numbers; the repeat results are extra fields.
-REPEAT_THRESHOLD_MS = 5
+REPEAT_THRESHOLD_MS = 50
 REPEAT_MIN_TOTAL_MS = 50
 _REPEAT_CAP = 1000000
 
