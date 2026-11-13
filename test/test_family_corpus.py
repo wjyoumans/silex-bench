@@ -11,6 +11,7 @@ from silex_bench.workloads import CLASS_UNIT, load_cases
 FAMILIES = {
     "cyclotomic",
     "cyclotomic_real",
+    "cyclotomic_reduced",
     "pure",
     "simplest_cubic",
     "simplest_quartic",
@@ -76,7 +77,7 @@ class FamilyCorpusTests(unittest.TestCase):
                     any(key in source for key in ("PARI/GP 2.17.4", "LMFDB", "Miller")),
                     source,
                 )
-                self.assertRegex(source, r"2026-10-0\d")
+                self.assertRegex(source, r"2026-1[01]-\d\d")
                 self.assertTrue(
                     any(key in source for key in ("certified", "uncertified", "table")),
                     source,
