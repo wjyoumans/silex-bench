@@ -300,12 +300,12 @@ _CLASS_UNIT_OPERATIONS = ("class_unit_proven", "class_unit_grh")
 # wall time reaches _REPEAT_MIN_TOTAL_MS.  The headline target_internal_*
 # values stay the single-call numbers; the repeat results are extra fields.
 REPEAT_THRESHOLD_MS = 50
-REPEAT_MIN_TOTAL_MS = 50
+REPEAT_MIN_TOTAL_MS = 1000
 _REPEAT_CAP = 1000000
 
 
 def _repeat_program(operation: str) -> str:
-    """GP lines run after the target: repeat timings for sub-ms PARI calls.
+    """GP lines run after the target: repeat timings under REPEAT_THRESHOLD_MS.
 
     Emits target_repeats / target_repeat_ms when the single-call target wall
     time is under REPEAT_THRESHOLD_MS (the same bnfinit, plus bnfcertify for

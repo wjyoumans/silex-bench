@@ -341,8 +341,10 @@ does not affect the marker.
 Clock identities remain backend-specific: Silex uses `steady_clock`, Hecke
 uses Julia `time_ns`, PARI uses `getwalltime`, and Magma uses `Realtime`.
 PARI class_unit samples also record `repeat_timing` from `getwalltime`
-repeats, run after the timed target block, for cases whose single call takes under 50 ms (`threshold_ms`) and for the
-quadratic family reference (`quadclassunit`). Cyclotomic fields of degree above
+repeats, run after the timed target block, for cases whose single call takes
+under 50 ms (`threshold_ms`) and for the quadratic family reference
+(`quadclassunit`). Each repeat loop runs until its total wall time reaches
+`min_total_wall_ms` (1000 ms). Cyclotomic fields of degree above
 2 instead record the partial K+ route (`galoissubcyclo`, `bnfinit(K+)`,
 `subcyclohminus`, plus `bnfcertify(K+)` when proven): class number only, no
 structure or generators, and one unit missing when the unit index Q is 2.

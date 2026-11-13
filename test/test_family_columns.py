@@ -86,29 +86,13 @@ class RepeatTimingProgramTests(unittest.TestCase):
         self.assertEqual(list(payload["timing"]["components_ms"]), ["bnfinit"])
 
     def test_threshold_is_50_ms_and_gates_the_repeat_block(self) -> None:
+        # The gate runs inside gp on the single-call wall time, so it is
+        # checked through the program text, not through Python-side parsing.
         self.assertEqual(REPEAT_THRESHOLD_MS, 50)
         for operation in ("class_unit_grh", "class_unit_proven"):
             final = _programs(_request(operation))[2]
             self.assertIn("target_internal_wall_ms < 50,", final)
             self.assertNotIn("target_internal_wall_ms < 5,", final)
-
-    def test_rows_at_4_20_and_60_ms(self) -> None:
-        # The gate runs inside gp on the single-call wall time; the Python side
-        # records repeat fields only when gp printed them (single call < 50 ms).
-        for single_ms, repeated in ((4, True), (20, True), (60, False)):
-            with self.subTest(single_ms=single_ms):
-                text = f"target_internal_wall_ms={single_ms}\n"
-                if single_ms < REPEAT_THRESHOLD_MS:
-                    text += (
-                        "target_repeats=12\n"
-                        f"target_repeat_ms={single_ms * 0.9}\n"
-                    )
-                repeat = _repeat_timing(parse_key_values(text))
-                if repeated:
-                    self.assertEqual(repeat["threshold_ms"], 50)
-                    self.assertEqual(repeat["target_repeats"], 12)
-                else:
-                    self.assertIsNone(repeat)
 
     def test_no_repeat_fields_means_no_repeat_timing(self) -> None:
         self.assertIsNone(_repeat_timing(parse_key_values("class_order=1\n")))
